@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#dc143c"/><rect x="72" y="112" width="368" height="328" rx="36" fill="white"/><rect x="72" y="112" width="368" height="82" rx="36" fill="#003893"/><text x="256" y="365" font-family="Arial" font-size="190" font-weight="700" text-anchor="middle" fill="#dc143c">प</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#073b35"/><stop offset=".55" stop-color="#087f6f"/><stop offset="1" stop-color="#0b5fa5"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#f2a65a"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="382" cy="118" r="54" fill="url(#sun)"/>
+<path d="M42 386 L164 238 L238 326 L318 218 L470 386 Z" fill="#dff7ef" opacity=".92"/>
+<path d="M42 410 L190 286 L286 372 L356 300 L470 410 Z" fill="#0a4f46" opacity=".9"/>
+<rect x="104" y="92" width="250" height="286" rx="42" fill="#fffaf0"/>
+<path d="M104 134a42 42 0 0 1 42-42h166a42 42 0 0 1 42 42v48H104z" fill="#dc143c"/>
+<circle cx="166" cy="92" r="18" fill="#ffd166"/><circle cx="292" cy="92" r="18" fill="#ffd166"/>
+<text x="229" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="800" fill="#073b35">२०८३</text>
+<path d="M76 438 q54-28 108 0 t108 0 t108 0" fill="none" stroke="#ffd166" stroke-width="14" stroke-linecap="round"/>
+<g><rect x="82" y="424" width="34" height="24" rx="5" fill="#2563eb"/><rect x="122" y="432" width="34" height="24" rx="5" fill="#ffffff"/><rect x="162" y="438" width="34" height="24" rx="5" fill="#dc2626"/><rect x="202" y="438" width="34" height="24" rx="5" fill="#16a34a"/><rect x="242" y="432" width="34" height="24" rx="5" fill="#facc15"/></g>
+</svg>
